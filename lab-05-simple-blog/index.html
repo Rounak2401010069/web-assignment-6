@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Blog</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Simple Blog Platform</h1>
+<h2>Create / Edit Post</h2>
+<input type="hidden" id="editIndex">
+<input type="text" id="title" placeholder="Enter Blog Title">
+<textarea id="content" placeholder="Write your blog content here..."></textarea>
+<button onclick="savePost()">Save Post</button>
+<h2>All Blog Posts</h2>
+<div id="blogPosts"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

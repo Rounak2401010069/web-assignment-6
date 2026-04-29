@@ -1,0 +1,52 @@
+body {
+font-family: Arial, sans-serif;
+background: #f2f2f2;
+margin: 20px;
+}
+.container {
+width: 80%;
+margin: auto;
+background: white;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0px 0px 10px gray;
+}
+h1, h2 {
+text-align: center;
+}
+input, textarea {
+width: 97%;
+padding: 10px;
+margin: 10px 0;
+}
+textarea {
+height: 120px;
+}
+button {
+background: blue;
+color: white;
+border: none;
+padding: 10px 15px;
+cursor: pointer;
+border-radius: 5px;
+}
+button:hover {
+background: darkblue;
+}
+.post {
+background: #f9f9f9;
+padding: 15px;
+margin-top: 20px;
+border-radius: 10px;
+border-left: 5px solid blue;
+}
+.post h3 {
+margin-bottom: 10px;
+}
+.edit-btn {
+background: green;
+margin-right: 10px;
+}
+.delete-btn {
+background: red;
+}
